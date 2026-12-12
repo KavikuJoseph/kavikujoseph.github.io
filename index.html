@@ -536,25 +536,71 @@ form.cf{display:grid;gap:12px}
           <a class="link" href="https://github.com/KavikuJoseph/health-behavioral-analytics-python" target="_blank" rel="noopener noreferrer">View repository →</a>
         </article>
 
+
 <!-- SPSS health analytics -->
 <article class="card proj hov reveal" data-c="data">
+  <div class="visual v-chart" aria-hidden="true">
+    <svg viewBox="0 0 300 130" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <linearGradient id="spssRocFill" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stop-color="#5ef0cf" stop-opacity=".18"/>
+          <stop offset="1" stop-color="#5ef0cf" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+
+      <!-- axes -->
+      <path d="M28 16 V108 H278" fill="none" stroke="#6f849b" stroke-width="1.2"/>
+      
+      <!-- reference line -->
+      <path d="M28 108 L278 16" fill="none" stroke="#6f849b" stroke-dasharray="5 5" stroke-width="1.2"/>
+
+      <!-- ROC area fill -->
+      <path d="M28 108 
+               L28 84 
+               L38 78 
+               L47 58 
+               L58 46
+               L92 41
+               L102 30
+               L120 20
+               L170 16
+               L278 16
+               L278 108 Z"
+            fill="url(#spssRocFill)"/>
+
+      <!-- ROC line -->
+      <path d="M28 108 
+               L28 84 
+               L38 78 
+               L47 58 
+               L58 46
+               L92 41
+               L102 30
+               L120 20
+               L170 16
+               L278 16"
+            fill="none" stroke="#5ef0cf" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+
+      <!-- label -->
+      <text x="228" y="44" text-anchor="middle" fill="#5ef0cf" font-size="24" font-weight="700">0.859</text>
+      <text x="228" y="62" text-anchor="middle" fill="#9fb1c6" font-size="10" letter-spacing="1">IN-SAMPLE ROC-AUC</text>
+    </svg>
+  </div>
 
   <div class="top">
-    <span class="cat">Data Science · SPSS</span>
+    <span class="cat">Data science · SPSS</span>
     <span class="arrow">↗</span>
   </div>
 
   <h3>Health &amp; Behavioural Analytics — SPSS</h3>
 
   <p>
-    Comprehensive 15-stage statistical analysis using
-    IBM SPSS Statistics, predictive modelling,
-    probability calibration and chronological
-    holdout validation.
+    Comprehensive 15-stage statistical analysis using IBM SPSS Statistics, covering regression,
+    hypothesis testing, ROC analysis, calibration and chronological holdout validation.
   </p>
 
   <ul>
-    <li>53 behavioral observations analyzed</li>
+    <li>53 behavioural observations analysed</li>
     <li>In-sample ROC-AUC: 0.859</li>
     <li>Linear regression R²: 0.501</li>
     <li>Optimized in-sample accuracy: 79.25%</li>
@@ -569,18 +615,13 @@ form.cf{display:grid;gap:12px}
     <span class="tag">Model Validation</span>
   </div>
 
-  <a class="link"
-     href="https://github.com/KavikuJoseph/health-behavioral-analytics-spss"
-     target="_blank" rel="noopener noreferrer">
+  <a class="link" href="https://github.com/KavikuJoseph/health-behavioral-analytics-spss" target="_blank" rel="noopener noreferrer">
     View repository →
   </a>
 
-  <a class="link"
-     href="https://github.com/KavikuJoseph/health-behavioral-analytics-spss/releases/tag/v1.0.0"
-     target="_blank" rel="noopener noreferrer">
+  <a class="link" href="https://github.com/KavikuJoseph/health-behavioral-analytics-spss/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">
     View research release →
   </a>
-
 </article>
 
         <!-- Vitals log -->
